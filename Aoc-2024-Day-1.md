@@ -1,4 +1,4 @@
-# --- Dzień 1: Histeria historyka ---
+# Dzień 1: Histeria historyka
 
 Główny historyk zawsze jest obecny podczas wielkiego wodowania sań bożonarodzeniowych, ale nikt go nie widział od miesięcy! Ostatnio słyszeli, że odwiedzał miejsca o znaczeniu historycznym dla Bieguna Północnego; grupa starszych historyków poprosiła cię, abyś towarzyszył im podczas sprawdzania miejsc, które ich zdaniem najprawdopodobniej odwiedzi.
 
@@ -39,7 +39,7 @@ Aby znaleźć całkowitą odległość między listą lewą a listą prawą, dod
 
 Twoje rzeczywiste listy lewa i prawa zawierają wiele identyfikatorów lokalizacji. Jaka jest całkowita odległość między listami?
 
-# --- Część druga ---
+# Część druga
 
 Twoja analiza potwierdziła tylko to, czego wszyscy się obawiali: dwie listy identyfikatorów lokalizacji są rzeczywiście bardzo różne.
 
