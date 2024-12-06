@@ -1,4 +1,4 @@
-# Dzień 4: Poszukiwania Ceres
+# Poszukiwania Ceres
 
 "Wygląda na to, że Szefa tu nie ma. Następny!" Jeden z Historyków wyciąga urządzenie i naciska jedyny przycisk na nim. Po krótkim błysku rozpoznajesz wnętrze stacji monitorującej Ceres!
 
