@@ -1,4 +1,4 @@
-# Dzień 2: Raporty Red-Nosed
+# Raporty Red-Nosed
 
 Na szczęście pierwsze miejsce, które chcą przeszukać Historycy, nie znajduje się daleko od biura Głównego Historyka.
 
