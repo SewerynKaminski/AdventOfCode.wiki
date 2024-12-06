@@ -87,11 +87,13 @@ Określ, które aktualizacje są już w prawidłowej kolejności. **Co otrzymasz
 Podczas gdy Elfy zabierają się do drukowania prawidłowo uporządkowanych aktualizacji, Ty masz trochę czasu, aby poprawić resztę.
 
 W przypadku każdej nieprawidłowo uporządkowanej aktualizacji użyj reguł kolejności stron, aby ustawić numery stron we właściwej kolejności. W powyższym przykładzie oto trzy nieprawidłowo uporządkowane aktualizacje i ich prawidłowa kolejność:
-```
-75,97,47,61,53 staje się 97,75,47,61,53.
-61,13,29 staje się 61,29,13.
-97,13,75,29,47 staje się 97,75,47,29,13.
-```
+
+```75,97,47,61,53``` staje się ```97,75,47,61,53```.
+
+```61,13,29``` staje się ```61,29,13```.
+
+```97,13,75,29,47``` staje się ```97,75,47,29,13```.
+
 Po wzięciu tylko nieprawidłowo uporządkowanych aktualizacji i prawidłowym uporządkowaniu ich, ich środkowe numery stron to ```47```, ```29``` i ```47```. Dodanie ich razem daje ```123```.
 
 Znajdź aktualizacje, które nie są we właściwej kolejności. **Co otrzymasz, jeśli zsumujesz numery środkowych stron po prawidłowym uporządkowaniu tylko tych aktualizacji?**
