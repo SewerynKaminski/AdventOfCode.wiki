@@ -55,12 +55,12 @@ Więcej raportów z powyższego przykładu jest teraz bezpiecznych:
 
  * ```9 7 6 2 1```: Niebezpieczny niezależnie od tego, który poziom został usunięty.
 
- * ```1 3 2 4 5```: Bezpieczne po usunięciu drugiego poziomu, 3.
+ * ```1 3 2 4 5```: Bezpieczne po usunięciu drugiego poziomu, `3`.
 
- * ```8 6 4 4 1```: Bezpieczne po usunięciu trzeciego poziomu, 4.
+ * ```8 6 4 4 1```: Bezpieczne po usunięciu trzeciego poziomu, `4`.
 
  * ```1 3 6 7 9```: Bezpieczne bez usuwania żadnego poziomu.
 
-Dzięki Tłumikowi Problemów 4 raporty są faktycznie bezpieczne!
+Dzięki Tłumikowi Problemów **`4`** raporty są faktycznie bezpieczne!
 
 Zaktualizuj swoją analizę, obsługując sytuacje, w których Tłumik Problemów może usunąć pojedynczy poziom z niebezpiecznych raportów. **Ile raportów jest teraz bezpiecznych?**
