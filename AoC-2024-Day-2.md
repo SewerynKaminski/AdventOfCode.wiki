@@ -37,7 +37,7 @@ W powyższym przykładzie raporty można uznać za bezpieczne lub niebezpieczne,
 
 W tym przykładzie 2 raporty są bezpieczne.
 
-Przeanalizuj nietypowe dane od inżynierów. Ile raportów jest bezpiecznych?
+Przeanalizuj nietypowe dane od inżynierów. **Ile raportów jest bezpiecznych?**
 
 # Część druga
 
@@ -63,4 +63,4 @@ Więcej raportów z powyższego przykładu jest teraz bezpiecznych:
 
 Dzięki Tłumikowi Problemów 4 raporty są faktycznie bezpieczne!
 
-Zaktualizuj swoją analizę, obsługując sytuacje, w których Tłumik Problemów może usunąć pojedynczy poziom z niebezpiecznych raportów. Ile raportów jest teraz bezpiecznych?
+Zaktualizuj swoją analizę, obsługując sytuacje, w których Tłumik Problemów może usunąć pojedynczy poziom z niebezpiecznych raportów. **Ile raportów jest teraz bezpiecznych?**
