@@ -1,4 +1,4 @@
-# Strażnik Gallivant
+# Strażnik Włóczęga
 
 Historycy ponownie używają swojego wymyślnego urządzenia, tym razem, aby zabrać was wszystkich do laboratorium produkującego prototypy skafandrów na Biegunie Północnym... w roku 1518! Okazuje się, że bezpośredni dostęp do historii jest bardzo wygodny dla grupy historyków.
 
