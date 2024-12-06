@@ -78,7 +78,7 @@ Z jakiegoś powodu Elfy muszą również znać środkowy numer strony każdej dr
 
 `75`,**`29`**,`13`
 
-Mają one odpowiednio środkowe numery stron `61`, `53` i `29`. Dodanie tych numerów stron daje `143`.
+Mają one odpowiednio środkowe numery stron `61`, `53` i `29`. Dodanie tych numerów stron daje **`143`**.
 
 Oczywiście musisz być ostrożny: rzeczywista lista reguł kolejności stron jest większa i bardziej skomplikowana niż w powyższym przykładzie.
 
@@ -96,6 +96,6 @@ W przypadku każdej nieprawidłowo uporządkowanej aktualizacji użyj reguł kol
 
 `97,13,75,29,47` staje się `97,75`,**`47`**,`29,13`.
 
-Po wzięciu tylko nieprawidłowo uporządkowanych aktualizacji i prawidłowym uporządkowaniu ich, ich środkowe numery stron to `47`, `29` i `47`. Dodanie ich razem daje `123`.
+Po wzięciu tylko nieprawidłowo uporządkowanych aktualizacji i prawidłowym uporządkowaniu ich, ich środkowe numery stron to `47`, `29` i `47`. Dodanie ich razem daje **`123`**.
 
 Znajdź aktualizacje, które nie są we właściwej kolejności. **Co otrzymasz, jeśli zsumujesz numery środkowych stron po prawidłowym uporządkowaniu tylko tych aktualizacji?**
