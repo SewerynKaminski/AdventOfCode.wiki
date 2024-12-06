@@ -12,7 +12,7 @@ Po wejściu do biura wszyscy potwierdzają, że Głównego Historyka rzeczywiśc
 
 W całym biurze Głównego Historyka historycznie znaczące miejsca są wymienione nie według nazwy, ale według unikalnego numeru zwanego identyfikatorem lokalizacji. Aby mieć pewność, że niczego nie pominą, Historycy podzielili się na dwie grupy, z których każda przeszukuje biuro i próbuje stworzyć własną kompletną listę identyfikatorów lokalizacji.
 
-Jest tylko jeden problem: trzymając dwie listy obok siebie (wprowadzane przez Ciebie w zagadce), szybko staje się jasne, że listy nie są zbyt podobne. Może możesz pomóc Historykom pogodzić ich listy?
+Jest tylko jeden problem: trzymając dwie listy obok siebie (wprowadzane przez Ciebie w zagadce), szybko staje się jasne, że listy nie są zbyt podobne. **Może możesz pomóc Historykom pogodzić ich listy?**
 
 Na przykład:
 ```
@@ -68,4 +68,4 @@ Piąta liczba, 3, pojawia się na prawej liście trzy razy; wynik podobieństwa 
 Ostatnia liczba, 3, pojawia się na prawej liście trzy razy; wynik podobieństwa ponownie wzrasta o 9.
 Tak więc dla tych przykładowych list wynik podobieństwa na końcu tego procesu wynosi 31 (9 + 4 + 0 + 0 + 9 + 9).
 
-Rozważ ponownie swoje listy po lewej i prawej stronie. Jaki jest ich wynik podobieństwa?
+Rozważ ponownie swoje listy po lewej i prawej stronie. **Jaki jest ich wynik podobieństwa?**
