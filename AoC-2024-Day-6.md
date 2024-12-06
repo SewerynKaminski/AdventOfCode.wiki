@@ -104,7 +104,7 @@ Na szczęście są prawie pewni, że dodanie jednej nowej przeszkody nie spowodu
 
 Aby zminimalizować ryzyko stworzenia paradoksu czasowego, Historianie chcieliby znać wszystkie możliwe pozycje takiej przeszkody. Nowa przeszkoda nie może zostać umieszczona na pozycji początkowej strażnika - strażnik jest tam teraz i by to zauważył.
 
-W powyższym przykładzie jest tylko 6 różnych pozycji, w których nowa przeszkoda spowodowałaby, że strażnik utknąłby w pętli. Diagramy tych sześciu sytuacji używają O do oznaczenia nowej przeszkody, `|` do pokazania pozycji, w której strażnik porusza się w górę/w dół, `-` do pokazania pozycji, w której strażnik porusza się w lewo/w prawo, i `+` do pokazania pozycji, w której strażnik porusza się zarówno w górę/w dół, jak i w lewo/w prawo.
+W powyższym przykładzie jest tylko 6 różnych pozycji, w których nowa przeszkoda spowodowałaby, że strażnik utknąłby w pętli. Diagramy tych sześciu sytuacji używają `O` do oznaczenia nowej przeszkody, `|` do pokazania pozycji, w której strażnik porusza się w górę/w dół, `-` do pokazania pozycji, w której strażnik porusza się w lewo/w prawo, i `+` do pokazania pozycji, w której strażnik porusza się zarówno w górę/w dół, jak i w lewo/w prawo.
 
 Opcja pierwsza, umieść prasę drukarską obok pozycji początkowej strażnika:
 ```
