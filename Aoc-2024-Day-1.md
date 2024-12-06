@@ -1,11 +1,5 @@
 # Histeria historyka
 
-Główny historyk zawsze jest obecny podczas wielkiego wodowania sań bożonarodzeniowych, ale nikt go nie widział od miesięcy! Ostatnio słyszeli, że odwiedzał miejsca o znaczeniu historycznym dla Bieguna Północnego; grupa starszych historyków poprosiła cię, abyś towarzyszył im podczas sprawdzania miejsc, które ich zdaniem najprawdopodobniej odwiedzi.
-
-Za każdym razem, gdy sprawdzane jest każde miejsce, zaznaczają je na swojej liście gwiazdką. Uważają, że Główny historyk musi znajdować się w jednym z pierwszych pięćdziesięciu miejsc, które sprawdzą, więc aby uratować Boże Narodzenie, musisz pomóc im zdobyć pięćdziesiąt gwiazdek na ich liście, zanim Święty Mikołaj wyruszy 25 grudnia.
-
-Zbieraj gwiazdki, rozwiązując łamigłówki. Każdego dnia w kalendarzu adwentowym będą dostępne dwie łamigłówki; druga łamigłówka zostanie odblokowana po ukończeniu pierwszej. Każda łamigłówka zapewnia jedną gwiazdkę. Powodzenia!
-
 Jeszcze nie wyszliście, a grupa starszych historyków elfów już napotkała problem: ich lista miejsc do sprawdzenia jest obecnie pusta. W końcu ktoś decyduje, że najlepszym miejscem do sprawdzenia będzie biuro Głównego Historyka.
 
 Po wejściu do biura wszyscy potwierdzają, że Głównego Historyka rzeczywiście nigdzie nie ma. Zamiast tego elfy odkrywają zbiór notatek i list historycznie znaczących miejsc! Wydaje się, że to planowanie Głównego Historyka przed wyjściem. Być może te notatki mogą posłużyć do określenia, w których miejscach szukać?
