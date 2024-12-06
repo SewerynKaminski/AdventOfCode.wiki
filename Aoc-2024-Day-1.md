@@ -1,4 +1,4 @@
-# Dzień 1: Histeria historyka
+# Histeria historyka
 
 Główny historyk zawsze jest obecny podczas wielkiego wodowania sań bożonarodzeniowych, ale nikt go nie widział od miesięcy! Ostatnio słyszeli, że odwiedzał miejsca o znaczeniu historycznym dla Bieguna Północnego; grupa starszych historyków poprosiła cię, abyś towarzyszył im podczas sprawdzania miejsc, które ich zdaniem najprawdopodobniej odwiedzi.
 
